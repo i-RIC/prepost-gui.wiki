@@ -27,7 +27,7 @@ To avoid problems, you'd better add as the first of the path settings, to avoid 
 
 ## QT_QPA_PLATFORM_PLUGIN_PATH setting
 
-As Environment Variable, "add QT_QPA_PLATFORM_PLUGIN_PATH". It should be the "platforms" folder in iRIC GUI
+As Environment Variable, add "QT_QPA_PLATFORM_PLUGIN_PATH". It should be the "platforms" folder in iRIC GUI
 installation path. It is typically "C:\Users\(Username)\iRIC\guis\prepost\platforms"
 
 Now you are done!
