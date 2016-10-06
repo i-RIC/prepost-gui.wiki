@@ -21,8 +21,9 @@ Copy these two files into (Your_python_install_path)\Lib\site-packages folder.
 ## Add iRIC GUI path to PATH environment variable.
 
 From Control Panel, go to "System" -> "System Detail" -> "Environment variables", and add your iRIC GUI
-path to PATH. It is typically "C:\Users\(Username)\iRIC\guis\prepost". To avoid problems, you had better
-add as the first of the path settings, to avoid using invalid DLL, that causes problems.
+path to PATH. It is typically "C:\Users\(Username)\iRIC\guis\prepost".
+
+To avoid problems, you'd better add as the first of the path settings, to avoid using invalid DLL, that causes problems.
 
 ## QT_QPA_PLATFORM_PLUGIN_PATH setting
 
