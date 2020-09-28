@@ -2,5 +2,3 @@ https://teams.microsoft.com/l/meetup-join/19%3ameeting_MDMwZDVkY2QtMzZmMS00ODA1L
 
 nays2dflood
 https://drive.google.com/drive/folders/10ij7Qs_3buhQxHVmawIdmVTn5j0trEoa?usp=sharing_eip&invite=CIWFyJkH&ts=5f2754b3
-
-https://us02web.zoom.us/j/85653722912?pwd=V2JCSzgwK3BITWNmQldlWHE2TDEzQT09
