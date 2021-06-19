@@ -6,7 +6,7 @@ With iRIC v4, new version of iriclib is released, for improvements and cleaning 
 
 iriclib used to use cgnslib, but now it does not use cgnslib, but uses HDF5 library directly.
 
-Because of this change, iriclib can open CGNS file much faster, and more stable.
+Because of this change, iriclib can open CGNS file much faster, and it is more stable.
 
 ## Add function to output multiple grids
 
@@ -18,7 +18,7 @@ Ex. Outputting calculation results for both 2D and 3D grid
 ```
 gridid_2d = 1  ! gridid for 2D grid is 1.
 
-! output 3D grid. gridid_3d is the grid ID for 3D grid.
+! output 3D grid. gridid_3d is a return value, and it is the grid ID for 3D grid.
 call cg_iric_write_grid3d_coords_withgridid(fid, isize, jsize, ksize, x, y, z, gridid_3d, ier)
 
 do while (t < tmax)
@@ -41,16 +41,16 @@ call cg_iric_read_grid_triangleelements(fid, nodeids, ier) ! nodeids stores the 
 ## Creating iric.f90
 
 New iriclib contains iric.f90. It contains definition of iriclib interfaces for FORTRAN 90.
-You can use it for the following objectives:
+You can use it for the following purposes:
 * Read it to check iriclib subroutine interface for FORTRAN
 * Build solver with iric.f90. Compiler will show errors if the arguments are invalid, so it will be easier to find bugs.
 
 ### How to change solver source code
 
 Add "use iric" where iriclib functions are used.
-Remove "_f". New iriclib functions for FORTRAN 90 do not have suffix "_f".
+Remove "_f". New iriclib functions for FORTRAN 90 do not have suffix "_f". And the names are the same to those for C/C++ and Python.
 
-For example like below:
+And example is shown below:
 
 ```
 subroutine write_cgns()
@@ -76,3 +76,88 @@ ifort *.obj libs\iriclib.lib -o solver.exe
 
 ## Cleaning interface
 
+Interfaces of iriclib functions are changed so that they become more clean and consistent.
+
+### Add fid to all cg_iric_XXXX functions
+
+Before:
+```
+call cg_iric_read_integer_f('mode', mode, ier)
+```
+
+After:
+```
+call cg_iric_read_integer(fid, 'mode', mode, ier)
+```
+
+Because of this change, cg_iRIC_XXXX_Mul() are removed.
+
+### Functions for opening and closing CGNS files
+
+Currently, subroutines prepared by cgnslib (cg_open and cg_close) are used to open and close CGNS files.
+Now new iriclib prepares its own subroutines for opening and closing. Please use them.
+
+New constants IRIC_MODE_MODIFY, and IRIC_MODE_READ
+
+Before:
+```
+call cg_open(filename, CG_MODE_MODIFY, fid, ier)
+
+...
+
+call cg_close(fid, ier)
+```
+
+After:
+```
+call cg_iric_open(filename, IRIC_MODE_MODIFY, fid, ier)
+
+...
+
+call cg_iric_close(fid, ier)
+```
+
+### Changing cg_iric_flush interface
+
+Before:
+```
+call cg_iric_flush_f(cgnsName, fid, ier)
+```
+
+After:
+```
+call cg_iric_flush(fid, ier)
+```
+
+### Changing function names
+
+Names of functions are changed, so that the names are more consistent with the other functions.
+
+|Before|After|
+| ---- | ---- |
+|cg_iRIC_GotoGridCoord2d|cg_iRIC_Read_Grid2d_Str_Size|
+|cg_iRIC_GetGridCoord2d|cg_iRIC_Read_Grid2d_Coords|
+|cg_iRIC_WriteGridCoord1d|cg_iRIC_Write_Grid1d_Coords|
+|cg_iRIC_WriteGridCoord2d|cg_iRIC_Write_Grid2d_Coords|
+|cg_iRIC_WriteGridCoord3d|cg_iRIC_Write_Grid3d_Coords|
+|cg_iRIC_Read_Sol_GridCoord2d|cg_iRIC_Read_Sol_Grid2d_Coords|
+|cg_iRIC_Read_Sol_GridCoord3d|cg_iRIC_Read_Sol_Grid3d_Coords|
+|cg_iRIC_Write_Sol_GridCoord2d|cg_iRIC_Write_Sol_Grid2d_Coords|
+|cg_iRIC_Write_Sol_GridCoord3d|cg_iRIC_Write_Sol_Grid3d_Coords|
+|cg_iRIC_Read_Sol_Integer|cg_iRIC_Read_Sol_Node_Integer|
+|cg_iRIC_Read_Sol_Real|cg_iRIC_Read_Sol_Node_Real|
+|cg_iRIC_Write_Sol_Integer|cg_iRIC_Write_Sol_Node_Integer|
+|cg_iRIC_Write_Sol_Real|cg_iRIC_Write_Sol_Node_Real|
+
+### Remove deprecated functions
+
+The functions below are removed.
+
+* cg_iRIC_Init
+* cg_iRIC_InitRead
+* cg_iRIC_GotoBase
+* cg_iRIC_GotoCC
+* cg_iRIC_GoToRawDataTop
+* iRIC_Write_Sol_Start
+* iRIC_Write_Sol_End
+* iRIC_Check_Lock
