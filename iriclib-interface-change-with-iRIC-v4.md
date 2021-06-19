@@ -28,7 +28,7 @@ do while (t < tmax)
   call cg_iric_write_sol_node_real_withgridid(fid, gridid_3d, 'Concentration', concentration, ier) ! output 3D result
 end do
 ```
-## Add function to read unstructured grid
+## Add functions to read unstructured grid
 
 ```
 call cg_iric_read_grid_nodecount(fid, node_count, ier)
@@ -40,17 +40,45 @@ call cg_iric_read_grid_triangleelements(fid, nodeids, ier) ! nodeids stores the 
 
 ## Creating iric.f90
 
-New iriclib contains iric.f90. It contains definition of iriclib interfaces for FORTRAN 90.
+New iriclib contains iric.f90, that defines iriclib interfaces for FORTRAN 90.
+
+Some part of iric.f90 is shown below:
+```
+module iric
+  implicit none
+
+  integer, parameter:: IRIC_MODE_READ = 0
+  integer, parameter:: IRIC_MODE_WRITE = 1
+  integer, parameter:: IRIC_MODE_MODIFY = 2
+
+  ...
+
+  subroutine cg_iric_read_integer(fid, name, value, ier)
+    integer, intent(in):: fid
+    character(*), intent(in):: name
+    integer, intent(out):: value
+    integer, intent(out):: ier
+
+    call cg_iric_read_integer_f2c &
+      (fid, name, value, ier)
+
+  end subroutine
+
+  ...
+
+end module
+```
+
 You can use it for the following purposes:
 * Read it to check iriclib subroutine interface for FORTRAN
 * Build solver with iric.f90. Compiler will show errors if the arguments are invalid, so it will be easier to find bugs.
 
 ### How to change solver source code
 
-Add "use iric" where iriclib functions are used.
-Remove "_f". New iriclib functions for FORTRAN 90 do not have suffix "_f". And the names are the same to those for C/C++ and Python.
+* Add "use iric" where iriclib functions are used.
+* Remove "_f". New iriclib functions for FORTRAN 90 do not have suffix "_f" so that the names are the same to those for C/C++ and Python.
 
-And example is shown below:
+Example is shown below:
 
 ```
 subroutine write_cgns()
@@ -95,9 +123,9 @@ Because of this change, cg_iRIC_XXXX_Mul() are removed.
 ### Functions for opening and closing CGNS files
 
 Currently, subroutines prepared by cgnslib (cg_open and cg_close) are used to open and close CGNS files.
-Now new iriclib prepares its own subroutines for opening and closing. Please use them.
+Now new iriclib prepares its own subroutines for opening and closing CGNS files, so please use them instead.
 
-New constants IRIC_MODE_MODIFY, and IRIC_MODE_READ
+New constants IRIC_MODE_MODIFY, and IRIC_MODE_READ are defined to be used with cg_iric_open.
 
 Before:
 ```
@@ -151,7 +179,7 @@ Names of functions are changed, so that the names are more consistent with the o
 
 ### Remove deprecated functions
 
-The functions below are removed.
+The functions below are deprecated and removed. Please remove the lines to call the deprecated functions.
 
 * cg_iRIC_Init
 * cg_iRIC_InitRead
