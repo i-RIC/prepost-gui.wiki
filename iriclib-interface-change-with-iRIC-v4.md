@@ -2,11 +2,13 @@
 
 With iRIC v4, new version of iriclib is released, for improvements and cleaning the APIs.
 
+This page explains how iriclib will be changed.
+
 ## Changing internal structure
 
 iriclib used to use cgnslib, but now it does not use cgnslib, but uses HDF5 library directly.
 
-Because of this change, iriclib can open CGNS file much faster, and it is more stable.
+Because of this change, iriclib can open CGNS files much faster, and it is more stable.
 
 ## Add function to output multiple grids
 
@@ -123,7 +125,7 @@ Because of this change, cg_iRIC_XXXX_Mul() are removed.
 ### Functions for opening and closing CGNS files
 
 Currently, subroutines prepared by cgnslib (cg_open and cg_close) are used to open and close CGNS files.
-Now new iriclib prepares its own subroutines for opening and closing CGNS files, so please use them instead.
+Now new iriclib provides its own subroutines for opening and closing CGNS files, so please use them instead.
 
 New constants IRIC_MODE_MODIFY, and IRIC_MODE_READ are defined to be used with cg_iric_open.
 
@@ -189,3 +191,30 @@ The functions below are deprecated and removed. Please remove the lines to call 
 * iRIC_Write_Sol_Start
 * iRIC_Write_Sol_End
 * iRIC_Check_Lock
+
+## Merging iricsolverlib to iriclib
+
+There was an unofficial library named "iricsolverlib", that provides misc functions for handling grids.
+Now iricsolverlib is merged to iriclib, and the API interface is changed so that they are more consistent
+with other iriclib functions.
+
+The main functions are as below:
+* cg_iRIC_Read_Grid2d_CellArea: Calculate area of cell
+* cg_iRIC_Read_Grid2d_Interpolate: Find grid cell that contains the point, and calculate weights for interpolation
+
+Example is shown below.
+
+```
+call cg_iRIC_Open(fname, IRIC_MODE_MODIFY, fid, ier)
+
+! load grid and get grid_handle
+call cg_iRIC_Read_Grid2d_Open(fid, grid_handle, ier)
+! calculate cell area
+call cg_iRIC_Read_Grid2d_CellArea(grid_handle, cellid, area, ier)
+! find grid cell that contains the point, and calculate weights for interpolation
+call cg_iRIC_Read_Grid2d_Interpolate(grid_handle, x, y, ok, count, nodeids, weights, ier)
+! close grid
+call cg_iRIC_Read_Grid2d_Close(grid_handle, ier)
+
+call cg_iRIC_Close(fid, ier)
+```
