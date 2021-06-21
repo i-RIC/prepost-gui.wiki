@@ -77,6 +77,7 @@ You can use it for the following purposes:
 
 ### How to change solver source code
 
+* Remove "include 'cgnslib_f.h'" and "include 'iriclib_f.h".
 * Add "use iric" where iriclib functions are used.
 * Remove "_f". New iriclib functions for FORTRAN 90 do not have suffix "_f" so that the names are the same to those for C/C++ and Python.
 
@@ -124,7 +125,7 @@ Because of this change, cg_iRIC_XXXX_Mul() are removed.
 
 ### Functions for opening and closing CGNS files
 
-Currently, subroutines prepared by cgnslib (cg_open and cg_close) are used to open and close CGNS files.
+Currently, subroutines provided by cgnslib (cg_open and cg_close) are used to open and close CGNS files.
 Now new iriclib provides its own subroutines for opening and closing CGNS files, so please use them instead.
 
 New constants IRIC_MODE_MODIFY, and IRIC_MODE_READ are defined to be used with cg_iric_open.
