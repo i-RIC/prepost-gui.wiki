@@ -29,11 +29,15 @@ https://github.com/i-RIC/iriclib/milestone/7
 
 ## Build environment
 
-https://github.com/i-RIC/iricdev/milestone/1
+https://github.com/i-RIC/iricdev-2019/milestone/1
 
 ## Installer
 
 https://github.com/i-RIC/online_update/milestone/2
+
+## iRIC migration guide for version 4 (Japanese)
+
+https://github.com/i-RIC/v4_migration_guide_jp/milestone/1
 
 ## iRIC GUI user manual
 
