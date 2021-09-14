@@ -35,10 +35,6 @@ https://github.com/i-RIC/iricdev/milestone/1
 
 https://github.com/i-RIC/online_update/milestone/1
 
-## iric-mi
-
-https://github.com/i-RIC/iric-mi/milestone/1
-
 ## iRIC GUI user manual
 
 https://github.com/i-RIC/gui_user_manual/milestone/1
