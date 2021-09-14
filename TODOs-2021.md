@@ -33,7 +33,7 @@ https://github.com/i-RIC/iricdev/milestone/1
 
 ## Installer
 
-https://github.com/i-RIC/online_update/milestone/1
+https://github.com/i-RIC/online_update/milestone/2
 
 ## iRIC GUI user manual
 
