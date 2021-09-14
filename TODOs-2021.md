@@ -21,7 +21,7 @@ Maybe sometimes difficult, but we will try to register all the tasks we've worke
 
 ## iRIC GUI
 
-https://github.com/i-RIC/prepost-gui/milestone/14
+https://github.com/i-RIC/prepost-gui/milestone/15
 
 ## iRIClib
 
