@@ -25,7 +25,7 @@ https://github.com/i-RIC/prepost-gui/milestone/15
 
 ## iRIClib
 
-https://github.com/i-RIC/iriclib/milestone/7
+https://github.com/i-RIC/iriclib_v4/milestone/1
 
 ## Build environment
 
