@@ -32,3 +32,7 @@ Deprecated. VTK 8.1 deprecated QVTKWidget, and advice to migrate to QVTKOpenGLNa
     * SToRM currently does not use iriclib?
 
 * Next meeting schedule
+  * May 10th 18:00 in Colorado 
+  * May 11th 9:00 in Tokyo
+
+
