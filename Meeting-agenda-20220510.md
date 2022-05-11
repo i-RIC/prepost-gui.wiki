@@ -11,6 +11,8 @@ Kazutake and I had a web meeting to check it with iRIC (develop), and I am going
 * On Scott's PC, when built with Qt 5.15, the buttons are now shown properly. It is fixed when high DPI setting is changed.
 * On AWS EC2 (with T3.large instance type) with clean Windows 10, when built with Qt 5.15, the whole window of iRIC becomes white, and nothing is displayed. Maybe because T3.large instance type does not have GPU?
 
+# iRIC-MI
+
 # TODO
 
 * Update .github/workflow/build.yml, by refering solver.cap repository
