@@ -1,0 +1,31 @@
+# iRIC v4 installer and repository
+
+For preparing iRIC v4 release, new repository and online installers are prepared:
+
+* iRIC v4 installer: https://github.com/i-RIC/online_update_v4/raw/main/iRIC_Installer_v4.exe
+* iRIC v4 (develop) installer: https://github.com/i-RIC/online_update_v4/raw/main/iRIC_Installer_v4_dev.exe
+* iRIC v4 online update repository: https://github.com/i-RIC/online_update_v4
+
+## TODOs
+
+* Fix iriclib_v4 repository setting so that new SDKs are pushed to online_update_v4 repository
+* Fix prepost-gui repository setting so that new GUI binaries are pushed to online_update_v4 repository
+
+# iriclib fix
+
+https://github.com/i-RIC/iriclib_v4/pull/41
+
+# Solver template
+
+Kazutake and I created a solver template repository.
+
+https://github.com/kazutake/iric-v4_solver
+
+It is based on your work to use GitHub actions to push new programs to online_update repository.
+
+The new points are:
+
+* It supports workflow to push files to online_update repository, without building. For solvers written in Python, it helps.
+* Solver developer can choose to which solver should be bundled: public, develop, or none.
+
+
