@@ -28,4 +28,15 @@ The new points are:
 * It supports workflow to push files to online_update repository, without building. For solvers written in Python, it helps.
 * Solver developer can choose to which solver should be bundled: public, develop, or none.
 
+## CAP version problem
+
+CAP Version problem (https://github.com/i-RIC/prepost-gui/blob/develop/libs/misc/versionnumber.cpp#L155-L160)
+
+## FASTMECH
+
+For fastmech need hdf5 file_id from
+
+* return H5CgnsFile impl->m_fileId in cg_iric_open
+* add function to get impl->m_fileId
+* add code to iriclib to remove calculation results
 
