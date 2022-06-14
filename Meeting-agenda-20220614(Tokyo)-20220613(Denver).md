@@ -40,3 +40,7 @@ For fastmech need hdf5 file_id from
 * add function to get impl->m_fileId
 * add code to iriclib to remove calculation results
 
+# Next meeting
+
+* 2022/07/11 Mon. 18:00 (Denver)
+* 2022/07/12 Thu. 9:00 (Tokyo)
