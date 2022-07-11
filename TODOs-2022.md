@@ -21,28 +21,14 @@ Maybe sometimes difficult, but we will try to register all the tasks we've worke
 
 ## iRIC GUI
 
-https://github.com/i-RIC/prepost-gui/milestone/15
+https://github.com/i-RIC/prepost-gui/milestone/16
 
 ## iRIClib
 
-https://github.com/i-RIC/iriclib_v4/milestone/1
-
 ## Build environment
-
-https://github.com/i-RIC/iricdev-2019/milestone/1
 
 ## Installer
 
-https://github.com/i-RIC/online_update/milestone/2
-
-## iRIC migration guide for version 4 (Japanese)
-
-https://github.com/i-RIC/v4_migration_guide_jp/milestone/1
-
 ## iRIC GUI user manual
 
-https://github.com/i-RIC/gui_user_manual/milestone/1
-
 ## iRIC solver developer manual
-
-https://github.com/i-RIC/gui_dev_manual/milestone/1
