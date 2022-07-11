@@ -19,6 +19,8 @@ To migrate DHABSIM, I'll add a function to iriclib, to know if the grid is struc
 
 Changing specification related to version number : https://github.com/i-RIC/prepost-gui/blob/develop/libs/misc/versionnumber.cpp#L155-L160
 
+Fix prepost-gui appveyor build:  Which version of QtInstallerFramework should we use?
+
 # Next meeting
 
 * 2022/8/XX (Denver)
