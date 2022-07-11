@@ -8,6 +8,8 @@ Prof. Sekine will work on the following solvers
 * River2D
 * DHABSIM
 
+To migrate DHABSIM, I'll add a function to iriclib, to know if the grid is structured or unstructured.
+
 # iRIC Meeting July 27, 28
 
 * Releasing iRIC v4
