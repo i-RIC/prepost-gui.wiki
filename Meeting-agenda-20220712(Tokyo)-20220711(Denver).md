@@ -1,0 +1,25 @@
+# iRIC TODOs 2022
+
+
+# Migrating solvers to iRIC v4
+
+Prof. Sekine will work on the following solvers
+
+* River2D
+* DHABSIM
+
+# iRIC Meeting July 27, 28
+
+* Releasing iRIC v4
+* iRIC-MI?
+
+# TODOs
+
+Changing specification related to version number : https://github.com/i-RIC/prepost-gui/blob/develop/libs/misc/versionnumber.cpp#L155-L160
+
+# Next meeting
+
+* 2022/8/XX (Denver)
+* 2022/8/XX (Tokyo)
+
+Introducing Takumi Kada san (coworker to work on iRIC)
