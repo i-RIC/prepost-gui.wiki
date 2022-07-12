@@ -24,7 +24,7 @@ Fix prepost-gui appveyor build:  Which version of QtInstallerFramework should we
 
 # Next meeting
 
-* 2022/8/XX (Denver)
-* 2022/8/XX (Tokyo)
+* 2022/8/15 18:00 (Denver)
+* 2022/8/16 9:00 (Tokyo)
 
 Introducing Takumi Kada san (coworker to work on iRIC)
