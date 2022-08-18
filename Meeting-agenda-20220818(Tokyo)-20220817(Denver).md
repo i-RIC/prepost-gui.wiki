@@ -23,6 +23,11 @@ iRIC v4 is released after the iRIC Meeting held in July.
 Jon and I had a discussion when he stayed in Sapporo, and we
 plan to make a contract to work on iRIC-MI.
 
+# Misc fixes to iRIC v4 installer
+
+* triangle.exe added
+* Intel FORTRAN debug DLLs added, because some solver developers requested, to making debug easy.
+
 # Deleting calculation result in CGNS file
 
 After investigating the implementation in cgnslib, I plan to implement the function that works in the way below:
