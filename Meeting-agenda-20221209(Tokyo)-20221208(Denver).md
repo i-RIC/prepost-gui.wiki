@@ -1,7 +1,7 @@
 # iRIC new functions
 
-* Font default setting on preference dialog
 * Importing grids from *.vtk
+* Font default setting on preference dialog
 * Colormap editing function improvement (in progress)
 
 # Improvement (bug fix?)
