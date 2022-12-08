@@ -9,7 +9,7 @@
 
 # Investigation about handling huge data
 
-* *.tpo: delaunay triangulation cause crash when the number of point exceeds 100 million
+* *.tpo: delaunay triangulation cause crash when the number of point exceeds 100 million. It seems that triangle cause crash.
 * *.tif: Importing GeoTIFF is very slow relative to QGIS. It is assumed that it is because iRIC implements unique function to convert coordinate system
 
 # iRIC-MI
