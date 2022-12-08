@@ -4,8 +4,8 @@
 * Importing grids from *.vtk
 * Colormap editing function improvement (in progress)
 
-# Bug fix
-* Visualization of polygon as calculation result
+# Improvement (bug fix?)
+* Visualization of polygon as calculation result is now faster: using vtkPolygon::trianguate() instead of triangle
 
 # Investigation about handling huge data
 
