@@ -17,3 +17,6 @@
 * Mizuho will make contract with River Mechanics in December 2022.
 
 # Next meeting:
+
+* 2023 January 12 Thursday 17:00 in Colorado
+* 2023 January 13 Friday 9:00 in Tokyo
