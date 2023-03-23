@@ -10,3 +10,6 @@
 * iRIC-MI GUI prototype demonstration
 
 # Next meeting:
+
+* 2023 April 20th 18:00 (Denver)
+* 2023 April 21st 09:00 (Tokyo)
