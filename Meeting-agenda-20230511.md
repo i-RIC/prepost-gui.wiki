@@ -1,6 +1,9 @@
 # Meeting agenda
 
-## Upgrading Intel One API for iriclib_v4, iricdev-2019
+## Upgrading Intel One API
+
+* iriclib_v4, iricdev-2019 is upgraded
+* How to upgrade solvers?
 
 ## iRIC GUI improvements
 
