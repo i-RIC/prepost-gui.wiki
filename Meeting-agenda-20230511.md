@@ -34,4 +34,5 @@
 
 ## Next Meeting
 
-* June 2023
+* June 8th 18:00 in Colorado
+* June 9th 09:00 in Tokyo
