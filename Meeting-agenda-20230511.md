@@ -4,9 +4,9 @@
 
 * iriclib_v4, iricdev-2019 is upgraded
 * How to upgrade solvers?
-  * Create github action to install newer version of Intel One API
-  * Modify build.yml to use the new github action to install Intel One API
-  * Modify build.bat to call ifx instead of ifort
+  * Create github action to install newer version of Intel One API - Scott
+  * Modify build.yml to use the new github action to install Intel One API - Keisuke, Scott
+  * Modify build.bat to call ifx instead of ifort - Keisuke, Scott
 
 ## iRIC GUI improvements
 
