@@ -11,6 +11,10 @@
 * Improvement of speed to draw contour
 * Improvement of speed to draw polygons
 
+## Off topic
+
+* ChatGPI API
+
 ## Events
 
 ### iRIC-MI meeting with Jon
