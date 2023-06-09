@@ -43,5 +43,5 @@ https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZGZhNWZjMmQtN2ViYy00MjhiL
 
 ## Next Meeting
 
-* xxxxxxx 18:00 in Colorado
-* xxxxxxx 09:00 in Tokyo
+* July 6th 18:00 in Colorado
+* July 7th 09:00 in Tokyo
