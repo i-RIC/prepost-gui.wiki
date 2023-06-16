@@ -11,6 +11,7 @@ https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzdkYmRiMGYtMTcxMS00NzM1L
 ## Other progress
 
 * Misc fix of iRIC-MI library function names, so that it becomes easier to migrate from iriclib v4.
+* Adding functions to iRIC-MI library, to use iriclib functions (i.e. reading geographic data)
 
 ## Future works in July
 
