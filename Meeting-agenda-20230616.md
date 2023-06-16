@@ -15,6 +15,10 @@ https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzdkYmRiMGYtMTcxMS00NzM1L
 ## Future works in July
 
 * Migrate the solvers below to new interface of iRIC-MI library
+   * Nays2DH
+   * Nays1dp
+   * NaysFlood
+   * RRI
 * Fix the documentation of iRIC-MI (change function names)
 
 ## Other topics
