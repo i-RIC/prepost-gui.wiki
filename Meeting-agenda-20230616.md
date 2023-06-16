@@ -29,4 +29,4 @@ https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzdkYmRiMGYtMTcxMS00NzM1L
 
 ## Next Meeting
 
-* July 27th night at Tokyo?
+* July 2th evening at Sapporo?
