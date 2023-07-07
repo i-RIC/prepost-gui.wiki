@@ -24,5 +24,5 @@ https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTA1OWNkMTQtMTAwMS00NzIxL
 
 ## Next Meeting
 
-* July 6th 18:00 in Colorado
-* July 7th 09:00 in Tokyo
+* August 9th 18:00 in Colorado
+* August 10th 09:00 in Tokyo
